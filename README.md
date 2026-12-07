@@ -1,5 +1,7 @@
 # Runaround
 
+Mod Catalog: https://jamesplotts.github.io/railroader-mods/#mod=runaround
+
 A Railroader mod (0.6+) that adds a **Runaround** right-click option to the locomotive designation (for example, `D&RGW 101`) in the Selected Locomotive window.
 
 ## What it does
