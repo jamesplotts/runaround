@@ -31,7 +31,7 @@
     <Message Importance="high" Text="Runaround deployed to $(ModDevDir)" />
   </Target>
 
-  <!-- Release: bin/Runaround/ plus bin/Runaround_<version>.zip for Nexus/GitHub. -->
+  <!-- Release: bin/Runaround/ plus bin/Runaround_<version>.zip for GitHub Releases. -->
   <Target Name="PackageRelease" AfterTargets="RenderManifest" Condition="'$(Configuration)' == 'Release'">
     <PropertyGroup>
       <PackRoot>$(MSBuildThisFileDirectory)bin/</PackRoot>
