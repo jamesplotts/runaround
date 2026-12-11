@@ -3,6 +3,7 @@
   "version": "__VERSION__",
   "name": "Runaround",
   "author": "jamesplotts",
+  "url": "https://github.com/jamesplotts/runaround",
   "description": "Right-click the locomotive designation in the Selected Locomotive window to run around the coupled cars, couple onto the opposite end, reconnect air, and release handbrakes.",
   "assemblies": ["Runaround.dll"],
   "dependencies": {
